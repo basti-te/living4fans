@@ -11,9 +11,10 @@ export default function SiteFooter() {
           <div className="footer-col">
             <span className="label">Atelier</span>
             <p className="body-copy" style={{ fontSize: 15 }}>
-              Aufbereitung und Neubeschichtung gebrauchter Möbelklassiker.
-              Ankauf, Verkauf und Beratung — Versand und Lieferung innerhalb
-              Deutschlands.
+              Eigene Kreationen aus gebrauchten Komponenten — Ankauf,
+              Beratung und persönliche Lieferung mit Aufbau im Umkreis von
+              rund 200 km um Steinfeld (Oldb.). Kleinere Artikel aus
+              Living4Toppings versenden wir deutschlandweit.
             </p>
           </div>
           <div className="footer-col">
