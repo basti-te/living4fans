@@ -6,38 +6,39 @@ import KundenGalerie from "@/components/KundenGalerie";
 import ReferenzGalerie from "@/components/ReferenzGalerie";
 import { REFERENZEN } from "@/lib/referenzen";
 import ProductCard from "@/components/ProductCard";
-import KiBadge from "@/components/KiBadge";
 import { USM_COLORS } from "@/lib/colors";
 import { getShopProducts } from "@/lib/shop";
 
-const PROCESS = [
+const WEG = [
   {
     num: "01",
-    title: "Demontage",
-    text: "Jedes Möbelstück wird vollständig in seine Einzelteile zerlegt — Rohre, Kugeln, Tablare, bis zur letzten Schraube.",
-    image: "/media/prozess-1.jpg",
-    alt: "Demontierte Chromrohre und Verbindungskugeln auf der Werkbank",
+    title: "Zuhören",
+    text: "Am Anfang steht ein persönliches Gespräch: Was wünschst du dir, was soll dein Möbel können, wo wird es stehen?",
   },
   {
     num: "02",
-    title: "Entlackung",
-    text: "Alle Metallflächen werden chemisch entlackt und phosphatiert. Zurück bleibt blankes Stahlblech — bereit für die neue Haut.",
-    image: "/media/prozess-2.jpg",
-    alt: "Entlackte Stahltablare hängen am Gestell der Beschichtungshalle",
+    title: "Planen & Visualisieren",
+    text: "Wir planen dein Möbel passend zu deinen Räumen — und zeigen dir vorab in einer Visualisierung, wie es bei dir wirken kann.",
   },
   {
     num: "03",
-    title: "Pulverbeschichtung",
-    text: "Elektrostatisch aufgetragen, in Ihrer Wunschfarbe: ein zeitloser Klassiker oder jeder RAL-Ton.",
-    image: "/media/prozess-3.jpg",
-    alt: "Feiner enzianblauer Pulvernebel legt sich auf ein Stahltablar",
+    title: "Erhalten & Aufbereiten",
+    text: "Gebrauchte Komponenten werden sorgfältig geprüft und aufbereitet; die Pulverbeschichtung in deiner Wunschfarbe übernimmt ein spezialisierter Fachbetrieb.",
   },
   {
     num: "04",
-    title: "Einbrennen & Montage",
-    text: "Bei rund 180 °C eingebrannt, wird die Oberfläche härter als jeder Lack. Danach: Endmontage und Funktionsprüfung.",
-    image: "/media/prozess-4.jpg",
-    alt: "Frisch beschichtete enzianblaue Tablare kühlen vor dem Einbrennofen aus",
+    title: "Details in Handarbeit",
+    text: "Individuell gefertigte Ergänzungen und textile Details aus unserer Kollektion Living4Toppings machen dein Möbel vollständig.",
+  },
+  {
+    num: "05",
+    title: "Liefern & Aufbauen",
+    text: "Im Umkreis von rund 200 Kilometern um Steinfeld liefern wir persönlich und bauen dein Statement-Piece bei dir auf.",
+  },
+  {
+    num: "06",
+    title: "Weiterdenken",
+    text: "Wenn sich dein Leben ändert, kann dein Möbel mitgehen: umbauen, erweitern, neu gestalten — deine Geschichte geht weiter.",
   },
 ];
 
@@ -68,7 +69,7 @@ export default async function Home() {
             <span className="eyebrow">Unser Versprechen</span>
             <h2 className="heading-display">
               Jedes Möbelstück ein Einzelstück. Aufbereitet in Handarbeit. Neu
-              beschichtet in Ihrer Wunschfarbe.
+              beschichtet in deiner Wunschfarbe.
             </h2>
           </Reveal>
         </div>
@@ -80,7 +81,7 @@ export default async function Home() {
       {/* Aus dem Bestand */}
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="display-deco-wrap" aria-hidden="true">
-          <div className="display-deco">Bestand</div>
+          <div className="display-deco">Kreationen</div>
         </div>
         <div className="container" style={{ marginTop: 56 }}>
           <Reveal>
@@ -95,9 +96,9 @@ export default async function Home() {
               className="mb-68"
             >
               <div>
-                <span className="eyebrow">Aus dem Bestand</span>
+                <span className="eyebrow">Unsere Kreationen</span>
                 <h2 className="heading-display" style={{ maxWidth: "18ch" }}>
-                  Aktuelle Stücke, bereit für Ihre Farbe.
+                  Aktuelle Entwürfe, gefertigt in deiner Farbe.
                 </h2>
               </div>
               <Link href="/shop" className="pill">
@@ -107,9 +108,10 @@ export default async function Home() {
           </Reveal>
           <Reveal delay={80}>
             <p className="body-copy mb-68">
-              Vom Beistelltisch bis zur Kücheninsel: Diese Möbelstücke stehen
-              aufbereitet bei uns in Steinfeld — jedes ein Einzelstück, jedes
-              in Ihrer RAL-Wunschfarbe erhältlich.
+              Vom Beistelltisch bis zur Kücheninsel: Diese Stücke entstehen
+              nach deiner Bestellung aus sorgfältig geprüften gebrauchten
+              Komponenten — jedes ein Einzelstück, jedes in deiner
+              RAL-Wunschfarbe.
             </p>
           </Reveal>
           <div className="product-grid">
@@ -137,7 +139,7 @@ export default async function Home() {
                 </span>
               ))}
               <span className="meta">
-                aufbereitet und beschichtet in Ihrer Farbe.
+                aufbereitet und beschichtet in deiner Farbe.
               </span>
             </p>
           </Reveal>
@@ -173,39 +175,72 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Interlude — volle Breite, ohne Text */}
-      <div className="interlude" style={{ position: "relative" }}>
+      {/* Die Menschen dahinter */}
+      <section className="section" style={{ paddingBottom: 40 }}>
+        <div className="container">
+          <div className="split">
+            <Reveal>
+              <div className="split-label">Die Menschen dahinter</div>
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="body-copy">
+                Hinter Living4Fans stehen Alesja und Stephan Schonhöft — ein
+                Ehepaar, das aus der gemeinsamen Begeisterung fürs Tüfteln
+                ein Familienunternehmen gemacht hat. Ihr Zuhause in Steinfeld
+                (Oldenburg) ist heute auch Showroom: Hier erlebst du unsere
+                Möbel dort, wo sie ihren Ursprung haben — mitten im Leben.
+              </p>
+              <div className="mt-40">
+                <Link href="/ueber-uns" className="text-link">
+                  Lerne uns kennen →
+                </Link>
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Interlude — Teamfoto, volle Breite */}
+      <div className="interlude">
         <img
-          src="/media/interlude-tanne.jpg"
-          alt="Tannengrünes Sideboard in einer verlassenen Galerie"
+          src="/media/team/beide-regalwand.jpg"
+          alt="Alesja und Stephan Schonhöft vor einer raumhohen weißen Regalwand"
           loading="lazy"
-          className="focus-right"
         />
-        <KiBadge text="KI-generierte Visualisierung" position="links" />
       </div>
 
-      {/* Prozess */}
+      {/* Der Weg */}
       <section className="section" style={{ paddingTop: 40 }}>
         <div className="display-deco-wrap" aria-hidden="true">
-          <div className="display-deco">Neuauflage</div>
+          <div className="display-deco">Gemeinsam</div>
         </div>
         <div className="container" style={{ marginTop: 56 }}>
           <Reveal>
-            <span className="eyebrow">Die Neuauflage</span>
-            <h2 className="heading-display mb-68" style={{ maxWidth: "18ch" }}>
-              Vier Schritte, ein Versprechen
-            </h2>
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "baseline",
+                flexWrap: "wrap",
+                gap: 20,
+              }}
+              className="mb-68"
+            >
+              <div>
+                <span className="eyebrow">Der Weg</span>
+                <h2 className="heading-display" style={{ maxWidth: "20ch" }}>
+                  Von deiner Idee zu deinem Statement-Piece
+                </h2>
+              </div>
+              <Link href="/konzept" className="pill">
+                Den ganzen Weg ansehen
+              </Link>
+            </div>
           </Reveal>
           <div className="process-grid">
-            {PROCESS.map((step, i) => (
+            {WEG.map((step, i) => (
               <Reveal key={step.num} delay={i * 90}>
                 <div>
-                  <div className="tile-frame">
-                    <div className="media-tile ratio-32">
-                      <img src={step.image} alt={step.alt} loading="lazy" />
-                      <KiBadge text="KI-generiert" />
-                    </div>
-                  </div>
                   <div className="process-step-num tabular">{step.num}</div>
                   <div className="process-step-title">{step.title}</div>
                   <p className="process-step-text">{step.text}</p>
@@ -225,7 +260,7 @@ export default async function Home() {
         </div>
         <div className="container" style={{ marginTop: 56 }}>
           <Reveal>
-            <span className="eyebrow">Ihre Wunschfarbe</span>
+            <span className="eyebrow">Deine Wunschfarbe</span>
             <h2 className="heading-display" style={{ maxWidth: "20ch" }}>
               13 Klassiker. Und jede RAL-Farbe dazwischen.
             </h2>
@@ -233,9 +268,10 @@ export default async function Home() {
           <Reveal delay={100}>
             <p className="body-copy mt-40">
               Die klassische Farbwelt ist der Ausgangspunkt — nicht die
-              Grenze. In unserer Pulverbeschichtung realisieren wir jede
-              RAL-Farbe: vom zurückhaltenden Kieselgrau bis zum leuchtenden
-              Verkehrsrot. Matt, seidenmatt oder feinstrukturiert.
+              Grenze. Gemeinsam mit einem spezialisierten Fachbetrieb für
+              Pulverbeschichtung realisieren wir jede RAL-Farbe: vom
+              zurückhaltenden Kieselgrau bis zum leuchtenden Verkehrsrot.
+              Matt, seidenmatt oder feinstrukturiert.
             </p>
           </Reveal>
           <div className="swatch-grid mt-68">
@@ -261,7 +297,7 @@ export default async function Home() {
                   }}
                 >
                   <span className="label" style={{ textAlign: "center" }}>
-                    Ihre<br />RAL-Farbe
+                    Deine<br />RAL-Farbe
                   </span>
                 </div>
                 <div className="label">
@@ -321,14 +357,14 @@ export default async function Home() {
       <section className="section">
         <div className="container">
           <Reveal>
-            <span className="eyebrow">Ihr Möbelstück, Ihre Farbe</span>
+            <span className="eyebrow">Dein Möbelstück, deine Farbe</span>
             <h2 className="heading-display" style={{ maxWidth: "22ch" }}>
-              Sie haben einen modularen Möbelklassiker — oder wünschen sich einen?
+              Du hast einen modularen Möbelklassiker — oder wünschst dir einen?
             </h2>
             <p className="body-copy mt-40">
-              Wir kaufen gebrauchte Möbel an, bereiten Ihr eigenes Stück in
-              Ihrer Wunschfarbe auf oder konfigurieren mit Ihnen eine passende
-              Lösung aus unserem Bestand.
+              Wir kaufen gebrauchte Möbel an, beziehen dein eigenes Stück in
+              die Planung ein oder gestalten mit dir eine passende Kreation
+              aus unseren Komponenten.
             </p>
             <div className="mt-40" style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
               <Link href="/kontakt" className="btn-filled">

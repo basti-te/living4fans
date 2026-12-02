@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s — Living4Fans",
   },
   description:
-    "Living4Fans bereitet gebrauchte Möbelklassiker in Handarbeit auf und pulverbeschichtet sie neu — in jeder RAL-Wunschfarbe. Sideboards, Highboards, Regale und Container — Versand und Lieferung innerhalb Deutschlands.",
+    "Living4Fans gestaltet persönliche Statement-Pieces aus gebrauchten Komponenten bewährter Möbelklassiker — neu pulverbeschichtet in deiner RAL-Wunschfarbe. Showroom in Steinfeld (Oldb.), persönliche Lieferung mit Aufbau.",
 };
 
 export const viewport: Viewport = {

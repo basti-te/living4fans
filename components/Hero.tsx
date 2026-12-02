@@ -10,11 +10,11 @@ export default function Hero() {
         <span className="eyebrow">Signatur Enzian — Enzianblau RAL 5010</span>
         <h1 className="hero-title">Living4Fans</h1>
         <p className="hero-claim hero-claim-desktop">
-          Aufbereitete Möbelklassiker — neu pulverbeschichtet in Ihrer
+          Statement-Pieces mit Geschichte — neu pulverbeschichtet in deiner
           RAL-Wunschfarbe.
         </p>
         <p className="hero-claim hero-claim-mobile">
-          Aufbereitete Möbelklassiker in Ihrer Wunschfarbe.
+          Statement-Pieces mit Geschichte, in deiner Wunschfarbe.
         </p>
       </div>
       <div className="hero-media">

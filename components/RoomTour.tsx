@@ -30,7 +30,7 @@ export default function RoomTour() {
         <span className="label tabular">Rundgang</span>
         <p>
           Raum für Raum, eine Handschrift — aufbereitete Möbelklassiker
-          prägen jede Bühne. Jedes Stück ein Einzelstück in Ihrer
+          prägen jede Bühne. Jedes Stück ein Einzelstück in deiner
           Wunschfarbe.
         </p>
       </div>

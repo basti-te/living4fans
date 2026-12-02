@@ -48,7 +48,7 @@ export type ShopSettings = {
 export const DEFAULT_SETTINGS: ShopSettings = {
   paketversandCents: 4900,
   lieferpauschaleCents: 14900,
-  radiusKm: 100,
+  radiusKm: 200,
   grossSchwelleCents: 250000,
   plzZentrum: "49439",
   zahlungStripe: false,
